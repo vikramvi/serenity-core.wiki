@@ -17,3 +17,10 @@
 
 
 - curl -u serenitylabs:129f4d2a-4626-4aca-825d-7eb9a0308a47 -X POST -H "Content-Type: application/octet-stream" https://saucelabs.com/rest/v1/storage/serenitylabs/WordPress-debug.apk?overwrite=true --data-binary @WordPress-debug.apk
+
+
+## Command Line Execution
+
+- mvn surefire:test -Dtest=WordPressAppTest -Dsaucelabs.url=http://serenitylabs:129f4d2a-4626-4aca-825d-7eb9a0308a47@ondemand.saucelabs.com:80/wd/hub -Dsaucelabs.access.key=129f4d2a-4626-4aca-825d-7eb9a0308a47 -Dsaucelabs.user.id=serenitylabs
+
+- serenitylabs / closet-fiducial-craze
