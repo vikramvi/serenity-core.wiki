@@ -2,7 +2,7 @@
 
 ### Invalid
 
-curl -u serenitylabs:129f4d2a-4626-4aca-825d-7eb9a0308a47 -X POST -H "Content-Type: application/octet-stream" https://saucelabs.com/rest/v1/storage/serenitylabs/WordPress.zip?overwrite=true --data-binary @/src/test/java/integration/resources/WordPress.zip
+- curl -u serenitylabs:129f4d2a-4626-4aca-825d-7eb9a0308a47 -X POST -H "Content-Type: application/octet-stream" https://saucelabs.com/rest/v1/storage/serenitylabs/WordPress.zip?overwrite=true --data-binary @/src/test/java/integration/resources/WordPress.zip
 
 `Warning: Couldn't read data from file`
 `Warning: "/src/test/java/integration/resourc/WordPress-debug.apk", this makes`
@@ -11,7 +11,9 @@ curl -u serenitylabs:129f4d2a-4626-4aca-825d-7eb9a0308a47 -X POST -H "Content-Ty
 
 ### Valid
 
-curl -u serenitylabs:129f4d2a-4626-4aca-825d-7eb9a0308a47 -X POST -H "Content-Type: application/octet-stream" https://saucelabs.com/rest/v1/storage/serenitylabs/WordPress.zip?overwrite=true --data-binary @WordPress.zip
+- Goto file ( to be uploaded ) directory
+
+- curl -u serenitylabs:129f4d2a-4626-4aca-825d-7eb9a0308a47 -X POST -H "Content-Type: application/octet-stream" https://saucelabs.com/rest/v1/storage/serenitylabs/WordPress.zip?overwrite=true --data-binary @WordPress.zip
 
 
-curl -u serenitylabs:129f4d2a-4626-4aca-825d-7eb9a0308a47 -X POST -H "Content-Type: application/octet-stream" https://saucelabs.com/rest/v1/storage/serenitylabs/WordPress-debug.apk?overwrite=true --data-binary @WordPress-debug.apk
+- curl -u serenitylabs:129f4d2a-4626-4aca-825d-7eb9a0308a47 -X POST -H "Content-Type: application/octet-stream" https://saucelabs.com/rest/v1/storage/serenitylabs/WordPress-debug.apk?overwrite=true --data-binary @WordPress-debug.apk
